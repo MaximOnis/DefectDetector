@@ -37,3 +37,7 @@ DefectDetector — настільний застосунок для виявле
 - InferenceEngine — логіка аналізу зображень і взаємодії з моделлю.
 - Data_loader.py — підготовка та завантаження даних.
 - model.joblib — збережена навчена модель.
+
+## Приклад
+<img width=48% height=48% alt="image" src="https://github.com/user-attachments/assets/86a3ffdb-f38c-475f-aa83-63812b2414f5" />
+<img width=48% height=48% alt="image" src="https://github.com/user-attachments/assets/cac15d90-b73a-484d-8c39-bfe65268a3fb" />
