@@ -1,4 +1,4 @@
-**English** | [Українська](README.md)
+**English** | [Українська](README.uk.md)
 ## DefectDetector
 DefectDetector is a desktop application for detecting defects in images of geometric shapes using computer vision and a neural network.
 
