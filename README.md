@@ -37,6 +37,7 @@ The application compares a test image with a defect-free reference image, genera
 - Data_loader.py — data preparation and loading.
 - model.joblib — the saved, trained model.
 
+## Example
 <img width=48% height=48% alt="image" src="https://github.com/user-attachments/assets/86a3ffdb-f38c-475f-aa83-63812b2414f5" />
 <img width=48% height=48% alt="image" src="https://github.com/user-attachments/assets/cac15d90-b73a-484d-8c39-bfe65268a3fb" />
 
